@@ -15,6 +15,12 @@ to tell you when a strategy is *not* profitable. On 11.7 years of real prices it
 walk-forward SMA crossover returned +32.3% out of sample against +254.6% for buy-and-hold SPY, and
 that +32.3% is not statistically distinguishable from zero.
 
+**In numbers:** 11.7 years of daily prices and a 606-asset point-in-time S&P 500 universe ·
+in-sample Sharpe overstated out of sample by ~2.7× · ~850 pp of survivorship bias exposed ·
+optimisers (Ledoit-Wolf, constrained QP, risk parity) matched to cvxpy within 1e-8 · OpenMP
+Monte Carlo and bootstrap up to 7.1× faster than vectorised NumPy (see [Performance](#performance)
+for which workload) · 89 tests on 4 platforms.
+
 ### What I built, in one table
 
 | Area | What it does | Where |
